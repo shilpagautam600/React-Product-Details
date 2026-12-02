@@ -1,0 +1,116 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page Background */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* Main Heading */
+h1 {
+  text-align: center;
+  color: #243b55;
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+/* Product Card */
+.product-card {
+  background: white;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* Product Title */
+.product-card h2 {
+  color: #243b55;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+/* Product Information */
+.product-card p {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+/* Price */
+.product-card .price {
+  color: #16a085;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+/* Tags Heading */
+.product-card h3 {
+  color: #243b55;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  font-size: 19px;
+}
+
+/* Tags Container */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Individual Tags */
+.tag {
+  background: #e8efff;
+  color: #3156a3;
+  padding: 9px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* First Tag */
+.first-tag {
+  background: #3156a3;
+  color: white;
+}
+
+/* Loading and Error Messages */
+body > #root h2 {
+  text-align: center;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  body {
+    padding: 25px 15px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .product-card {
+    padding: 22px;
+  }
+
+  .product-card h2 {
+    font-size: 21px;
+  }
+}
